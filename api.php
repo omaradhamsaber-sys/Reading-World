@@ -1,5 +1,5 @@
 <?php
-// Account, persistence and server-side authorization | Assigned: Fares
+// Account, persistence and server-side authorization | Assigned: Fares Mohamed Abdo
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
 header('X-Content-Type-Options: nosniff');
@@ -25,3 +25,4 @@ if(in_array($a,['admin_stats','admin_delete_review'],true)){
  output(['users'=>(int)query('SELECT COUNT(*) FROM users')->fetchColumn(),'favorites'=>(int)query('SELECT COUNT(*) FROM favorites')->fetchColumn(),'review_count'=>(int)query('SELECT COUNT(*) FROM reviews')->fetchColumn(),'reviews'=>reviews()]);
 }
 $book=filter_var($d['book_id']??null,FILTER_VALIDATE_INT);if(!$book||$book<1||$book>48)output(['error'=>'Invalid book'],400);if($a==='favorite'){if(in_array($book,fav($id),true))query('DELETE FROM favorites WHERE user_id=? AND book_id=?',[$id,$book]);else query('INSERT INTO favorites(user_id,book_id) VALUES(?,?)',[$id,$book]);output(['favorites'=>fav($id)]);}if($a==='review'){$rating=filter_var($d['rating']??null,FILTER_VALIDATE_INT);$comment=trim((string)($d['comment']??''));if(!$rating||$rating<1||$rating>5||!$comment||strlen($comment)>500)output(['error'=>'Invalid rating or comment'],400);query('INSERT INTO reviews(user_id,book_id,rating,comment) VALUES(?,?,?,?)',[$id,$book,$rating,$comment]);output(['reviews'=>reviews()]);}output(['error'=>'Unknown action'],404);}catch(Throwable $e){output(['error'=>'Server error'],500);}
+

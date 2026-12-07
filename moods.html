@@ -1,520 +1,324 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width,initial-scale=1" name="viewport"/>
-  <title>
-   Reading World | Books for Every Mood
-  </title>
-  <link href="style.css" rel="stylesheet"/>
-  <script defer="" src="app.js">
-  </script>
- </head>
- <body data-page="moods">
-  <!-- OPENING ANIMATION | Assigned responsibility: Fares -->
-  <div aria-label="Opening animation" hidden="" id="intro">
-   <button id="skip">
-    Skip intro ↗
-   </button>
-   <div class="scene">
-    <div class="book">
-     <div class="cover">
-     </div>
-     <div class="paper left">
-     </div>
-     <div class="paper right">
-     </div>
-     <div class="flip f1">
-     </div>
-     <div class="flip f2">
-     </div>
-     <div class="flip f3">
-     </div>
-    </div>
-   </div>
-   <h1>
-    Reading World
-   </h1>
-   <p>
-    Books for Every Mood.
-   </p>
-  </div>
-  <!-- HEADER AND NAVIGATION | Assigned responsibility: Abdelaziz Mohamed Abdelaziz -->
-  <header>
-   <a class="brand" href="#home">
-    <img alt="" src="logo.png"/>
-    Reading World
-   </a>
-   <nav>
-    <button data-view="home">
-     Home
-    </button>
-    <button data-view="browse">
-     Explore
-    </button>
-    <button data-view="favorites">
-     My shelf
-    </button>
-    <button data-view="community">
-     Community
-    </button>
-    <button data-view="moods">
-     Mood shelves
-    </button>
-    <button data-view="discover">
-     Online catalog
-    </button>
-    <button data-view="about">
-     About
-    </button>
-    <button data-view="profile">
-     Profile
-    </button>
-    <button id="account">
-     Sign in
-    </button>
-    <button data-view="admin" hidden="" id="adminNav">
-     Admin
-    </button>
-   </nav>
-  </header>
-  <main>
-   <!-- SECTION: home | Assigned responsibility: Abdelaziz Mohamed Abdelaziz -->
-   <section class="view" id="home">
-    <div class="hero">
-     <div>
-      <span class="eyebrow">
-       YOUR NEXT CHAPTER STARTS HERE
-      </span>
-      <h1>
-       Less scrolling.
-       <br/>
-       More
-       <em>
-        discovering.
-       </em>
-      </h1>
-      <p>
-       Make room for stories, new ideas and a moment of calm. Find books that fit who you are and how you feel today.
-      </p>
-      <button class="primary" id="start">
-       Find my next book →
-      </button>
-      <button class="secondary" data-view="browse">
-       Explore the library
-      </button>
-     </div>
-     <img alt="Reading World illustration" src="logo.png"/>
-    </div>
-    <div class="features">
-     <article>
-      <h3>
-       01 · Your interests
-      </h3>
-      <p>
-       Explore what inspires you.
-      </p>
-     </article>
-     <article>
-      <h3>
-       02 · Your pace
-      </h3>
-      <p>
-       Read at a level that feels right.
-      </p>
-     </article>
-     <article>
-      <h3>
-       03 · Your mood
-      </h3>
-      <p>
-       Discover a story for this moment.
-      </p>
-     </article>
-    </div>
-    <section class="home-extra">
-     <span class="eyebrow">
-      A WORLD OF STORIES
-     </span>
-     <h2>
-      Discover a book for every chapter of your life.
-     </h2>
-     <div class="features">
-      <article>
-       <h3>
-        48 curated books
-       </h3>
-       <p>
-        Hand-selected titles across nine interests.
-       </p>
-       <button class="secondary" data-view="browse">
-        Browse collection →
-       </button>
-      </article>
-      <article>
-       <h3>
-        Find your mood
-       </h3>
-       <p>
-        Explore nine mood shelves.
-       </p>
-       <button class="secondary" data-view="moods">
-        Explore moods →
-       </button>
-      </article>
-      <article>
-       <h3>
-        Beyond our shelves
-       </h3>
-       <p>
-        Search the worldwide Open Library catalog.
-       </p>
-       <button class="secondary" data-view="discover">
-        Search online →
-       </button>
-      </article>
-     </div>
-    </section>
-   </section>
-   <!-- SECTION: quiz | Assigned responsibility: Omar Adham Saber -->
-   <section class="view" id="quiz">
-    <div class="quizbox">
-     <span class="eyebrow" id="step">
-     </span>
-     <div class="track">
-      <div id="progress">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>Reading World | Books for Every Mood</title>
+    <link href="style.css" rel="stylesheet" />
+    <script defer="" src="app.js"></script>
+  </head>
+  <body data-page="moods">
+    <!-- OPENING ANIMATION | Assigned responsibility: Fares Mohamed Abdo -->
+    <div aria-label="Opening animation" hidden="" id="intro">
+      <button id="skip">Skip intro ↗</button>
+      <div class="scene">
+        <div class="book">
+          <div class="cover"></div>
+          <div class="paper left"></div>
+          <div class="paper right"></div>
+          <div class="flip f1"></div>
+          <div class="flip f2"></div>
+          <div class="flip f3"></div>
+        </div>
       </div>
-     </div>
-     <h1 id="question">
-     </h1>
-     <p id="hint">
-     </p>
-     <div id="choices">
-     </div>
-     <div class="quiznav">
-      <button id="back">
-       ← Back
-      </button>
-      <button class="primary" disabled="" id="next">
-       Continue →
-      </button>
-     </div>
+      <h1>Reading World</h1>
+      <p>Books for Every Mood.</p>
     </div>
-   </section>
-   <!-- SECTION: results | Assigned responsibility: Omar Adham Saber -->
-   <section class="view" id="results">
-    <span class="eyebrow">
-     MADE FOR YOU
-    </span>
-    <h1>
-     Your personal reading list
-    </h1>
-    <p id="summary">
-    </p>
-    <button class="secondary" id="restart">
-     Retake quiz
-    </button>
-    <div class="books" id="resultsGrid">
-    </div>
-   </section>
-   <!-- SECTION: browse | Assigned responsibility: Abdallah Sameh Elkholy -->
-   <section class="view" id="browse">
-    <h1>
-     Explore the library
-    </h1>
-    <p>
-     48 curated books with mood and reading-level tags.
-     <button class="secondary" data-view="discover">
-      Search the online catalog →
-     </button>
-    </p>
-    <input aria-label="Search books" id="search" placeholder="Search title, author or genre"/>
-    <div class="filters">
-     <label>
-      Genre
-      <select id="genreFilter">
-       <option value="">
-        All genres
-       </option>
-      </select>
-     </label>
-     <label>
-      Reading level
-      <select id="levelFilter">
-       <option value="">
-        All levels
-       </option>
-       <option>
-        Beginner
-       </option>
-       <option>
-        Intermediate
-       </option>
-       <option>
-        Advanced
-       </option>
-      </select>
-     </label>
-     <p id="catalogCount" role="status">
-     </p>
-    </div>
-    <div class="books" id="browseGrid">
-    </div>
-   </section>
-   <!-- SECTION: favorites | Assigned responsibility: Fares -->
-   <section class="view" id="favorites">
-    <h1>
-     My reading shelf
-    </h1>
-    <p>
-     Your saved books, all in one place.
-    </p>
-    <button class="secondary" id="shareShelf">
-     Copy reading list
-    </button>
-    <div class="books" id="favoritesGrid">
-    </div>
-   </section>
-   <!-- SECTION: community | Assigned responsibility: Abdallah Sameh Elkholy -->
-   <section class="view" id="community">
-    <h1>
-     Community notes
-    </h1>
-    <p>
-     Discover what readers think. Open any book to leave a review.
-    </p>
-    <div id="communityGrid">
-    </div>
-   </section>
-   <!-- SECTION: moods | Assigned responsibility: Abdallah Sameh Elkholy -->
-   <section class="view active" id="moods">
-    <h1>
-     Mood shelves
-    </h1>
-    <p>
-     Find a book for how you feel today.
-    </p>
-    <label for="moodFilter">
-     Choose your mood
-    </label>
-    <select id="moodFilter">
-     <option>
-      Happy
-     </option>
-     <option>
-      Sad
-     </option>
-     <option>
-      Excited
-     </option>
-     <option>
-      Relaxed
-     </option>
-     <option>
-      Romantic
-     </option>
-     <option>
-      Curious
-     </option>
-     <option>
-      Motivated
-     </option>
-     <option>
-      Stressed
-     </option>
-     <option>
-      Bored
-     </option>
-    </select>
-    <div class="books" id="moodGrid">
-    </div>
-   </section>
-   <!-- SECTION: discover | Assigned responsibility: Abdallah Sameh Elkholy -->
-   <section class="view" id="discover">
-    <h1>
-     Explore the world of books
-    </h1>
-    <p>
-     Search the live Open Library catalog. Results link to the source, where reading availability varies. Online results are separate from the curated shelf and community.
-    </p>
-    <form id="externalForm">
-     <label for="externalQuery">
-      Title, author or subject
-     </label>
-     <input id="externalQuery" maxlength="150" placeholder="e.g. ancient Egypt" required=""/>
-     <button class="primary">
-      Search online
-     </button>
-    </form>
-    <p id="externalStatus" role="status">
-    </p>
-    <div class="books" id="externalGrid">
-    </div>
-    <button class="secondary" disabled="" id="externalPrev">
-     Previous page
-    </button>
-    <button class="secondary" disabled="" id="externalNext">
-     Next page
-    </button>
-   </section>
-   <!-- SECTION: profile | Assigned responsibility: Fares -->
-   <section class="view" id="profile">
-    <h1>
-     My profile
-    </h1>
-    <p id="profileStatus">
-    </p>
-    <p id="profileCount">
-    </p>
-    <button class="primary" id="profileLogin">
-     Sign in / Sign out
-    </button>
-    <button class="secondary" data-view="favorites">
-     My shelf
-    </button>
-   </section>
-   <!-- SECTION: about | Assigned responsibility: Abdelaziz Mohamed Abdelaziz -->
-   <section class="view" id="about">
-    <h1>
-     About Reading World
-    </h1>
-    <p>
-     Project 10 · Community Library with Mood Shelves
-    </p>
-    <p>
-     Books for Every Mood. A personalized reading experience powered by a rule-based recommendation system.
-    </p>
-    <h2>
-     Project team
-    </h2>
-    <div class="features">
-     <article>
-      <h3>
-       Abdelaziz Mohamed Abdelaziz
-      </h3>
-      <p>
-       Home &amp; Navigation
-      </p>
-     </article>
-     <article>
-      <h3>
-       Abdallah Sameh Elkholy
-      </h3>
-      <p>
-       Catalog &amp; Community
-      </p>
-     </article>
-     <article>
-      <h3>
-       Omar Adham Saber
-      </h3>
-      <p>
-       Onboarding &amp; Recommendations
-      </p>
-     </article>
-     <article>
-      <h3>
-       Fares
-      </h3>
-      <p>
-       Animation &amp; Personal Shelf
-      </p>
-     </article>
-    </div>
-   </section>
-   <section class="view" id="admin">
-    <span class="eyebrow">
-     LIBRARY MANAGEMENT
-    </span>
-    <h1>
-     Admin dashboard
-    </h1>
-    <p id="adminStatus" role="status">
-     Checking administrator access…
-    </p>
-    <div class="features" id="adminStats">
-    </div>
-    <h2>
-     Moderate community reviews
-    </h2>
-    <div id="adminReviews">
-    </div>
-   </section>
-  </main>
-  <dialog id="details">
-   <button aria-label="Close" class="close">
-    ×
-   </button>
-   <div id="detailBody">
-   </div>
-   <form id="reviewForm">
-    <h3>
-     Leave a review
-    </h3>
-    <label>
-     Rating
-     <select id="rating">
-      <option>
-       5
-      </option>
-      <option>
-       4
-      </option>
-      <option>
-       3
-      </option>
-      <option>
-       2
-      </option>
-      <option>
-       1
-      </option>
-     </select>
-    </label>
-    <textarea id="comment" maxlength="500" placeholder="What did you think?" required=""></textarea>
-    <button class="primary">
-     Post review
-    </button>
-   </form>
-   <div id="bookReviews">
-   </div>
-  </dialog>
-  <dialog id="auth">
-   <button aria-label="Close" class="close">
-    ×
-   </button>
-   <h2>
-    Your Reading World account
-   </h2>
-   <form id="authForm">
-    <label>
-     Name (for registration)
-     <input id="name" maxlength="80"/>
-    </label>
-    <label>
-     Email
-     <input id="email" required="" type="email"/>
-    </label>
-    <label>
-     Password
-     <input id="password" minlength="8" required="" type="password"/>
-    </label>
-    <button class="primary" value="login">
-     Sign in
-    </button>
-    <button class="secondary" value="register">
-     Create account
-    </button>
-   </form>
-   <p id="authMessage" role="status">
-   </p>
-  </dialog>
-  <footer>
-   READING WORLD · Books for Every Mood
-   <span id="mode">
-   </span>
-  </footer>
-  <div id="toast" role="status">
-  </div>
- </body>
+    <!-- HEADER AND NAVIGATION | Assigned responsibility: Abdelaziz Mohamed Abdelaziz -->
+    <header>
+      <a class="brand" href="#home">
+        <img alt="" src="logo.png" />
+        Reading World
+      </a>
+      <nav>
+        <button data-view="home">Home</button>
+        <button data-view="browse">Explore</button>
+        <button data-view="favorites">My shelf</button>
+        <button data-view="community">Community</button>
+        <button data-view="moods">Mood shelves</button>
+        <button data-view="discover">Online catalog</button>
+        <button data-view="about">About</button>
+        <button data-view="profile">Profile</button>
+        <button id="account">Sign in</button>
+        <button data-view="admin" hidden="" id="adminNav">Admin</button>
+      </nav>
+    </header>
+    <main>
+      <!-- SECTION: home | Assigned responsibility: Abdelaziz Mohamed Abdelaziz -->
+      <section class="view" id="home">
+        <div class="hero">
+          <div>
+            <span class="eyebrow"> YOUR NEXT CHAPTER STARTS HERE </span>
+            <h1>
+              Less scrolling.
+              <br />
+              More
+              <em> discovering. </em>
+            </h1>
+            <p>
+              Make room for stories, new ideas and a moment of calm. Find books
+              that fit who you are and how you feel today.
+            </p>
+            <button class="primary" id="start">Find my next book →</button>
+            <button class="secondary" data-view="browse">
+              Explore the library
+            </button>
+          </div>
+          <img alt="Reading World illustration" src="logo.png" />
+        </div>
+        <div class="features">
+          <article>
+            <h3>01 · Your interests</h3>
+            <p>Explore what inspires you.</p>
+          </article>
+          <article>
+            <h3>02 · Your pace</h3>
+            <p>Read at a level that feels right.</p>
+          </article>
+          <article>
+            <h3>03 · Your mood</h3>
+            <p>Discover a story for this moment.</p>
+          </article>
+        </div>
+        <section class="home-extra">
+          <span class="eyebrow"> A WORLD OF STORIES </span>
+          <h2>Discover a book for every chapter of your life.</h2>
+          <div class="features">
+            <article>
+              <h3>48 curated books</h3>
+              <p>Hand-selected titles across nine interests.</p>
+              <button class="secondary" data-view="browse">
+                Browse collection →
+              </button>
+            </article>
+            <article>
+              <h3>Find your mood</h3>
+              <p>Explore nine mood shelves.</p>
+              <button class="secondary" data-view="moods">
+                Explore moods →
+              </button>
+            </article>
+            <article>
+              <h3>Beyond our shelves</h3>
+              <p>Search the worldwide Open Library catalog.</p>
+              <button class="secondary" data-view="discover">
+                Search online →
+              </button>
+            </article>
+          </div>
+        </section>
+      </section>
+      <!-- SECTION: quiz | Assigned responsibility: Omar Adham Saber -->
+      <section class="view" id="quiz">
+        <div class="quizbox">
+          <span class="eyebrow" id="step"> </span>
+          <div class="track">
+            <div id="progress"></div>
+          </div>
+          <h1 id="question"></h1>
+          <p id="hint"></p>
+          <div id="choices"></div>
+          <div class="quiznav">
+            <button id="back">← Back</button>
+            <button class="primary" disabled="" id="next">Continue →</button>
+          </div>
+        </div>
+      </section>
+      <!-- SECTION: results | Assigned responsibility: Omar Adham Saber -->
+      <section class="view" id="results">
+        <span class="eyebrow"> MADE FOR YOU </span>
+        <h1>Your personal reading list</h1>
+        <p id="summary"></p>
+        <button class="secondary" id="restart">Retake quiz</button>
+        <div class="books" id="resultsGrid"></div>
+      </section>
+      <!-- SECTION: browse | Assigned responsibility: Abdallah Sameh Elkholy -->
+      <section class="view" id="browse">
+        <h1>Explore the library</h1>
+        <p>
+          48 curated books with mood and reading-level tags.
+          <button class="secondary" data-view="discover">
+            Search the online catalog →
+          </button>
+        </p>
+        <input
+          aria-label="Search books"
+          id="search"
+          placeholder="Search title, author or genre"
+        />
+        <div class="filters">
+          <label>
+            Genre
+            <select id="genreFilter">
+              <option value="">All genres</option>
+            </select>
+          </label>
+          <label>
+            Reading level
+            <select id="levelFilter">
+              <option value="">All levels</option>
+              <option>Beginner</option>
+              <option>Intermediate</option>
+              <option>Advanced</option>
+            </select>
+          </label>
+          <p id="catalogCount" role="status"></p>
+        </div>
+        <div class="books" id="browseGrid"></div>
+      </section>
+      <!-- SECTION: favorites | Assigned responsibility: Fares Mohamed Abdo -->
+      <section class="view" id="favorites">
+        <h1>My reading shelf</h1>
+        <p>Your saved books, all in one place.</p>
+        <button class="secondary" id="shareShelf">Copy reading list</button>
+        <div class="books" id="favoritesGrid"></div>
+      </section>
+      <!-- SECTION: community | Assigned responsibility: Abdallah Sameh Elkholy -->
+      <section class="view" id="community">
+        <h1>Community notes</h1>
+        <p>Discover what readers think. Open any book to leave a review.</p>
+        <div id="communityGrid"></div>
+      </section>
+      <!-- SECTION: moods | Assigned responsibility: Abdallah Sameh Elkholy -->
+      <section class="view active" id="moods">
+        <h1>Mood shelves</h1>
+        <p>Find a book for how you feel today.</p>
+        <label for="moodFilter"> Choose your mood </label>
+        <select id="moodFilter">
+          <option>Happy</option>
+          <option>Sad</option>
+          <option>Excited</option>
+          <option>Relaxed</option>
+          <option>Romantic</option>
+          <option>Curious</option>
+          <option>Motivated</option>
+          <option>Stressed</option>
+          <option>Bored</option>
+        </select>
+        <div class="books" id="moodGrid"></div>
+      </section>
+      <!-- SECTION: discover | Assigned responsibility: Abdallah Sameh Elkholy -->
+      <section class="view" id="discover">
+        <h1>Explore the world of books</h1>
+        <p>
+          Search the live Open Library catalog. Results link to the source,
+          where reading availability varies. Online results are separate from
+          the curated shelf and community.
+        </p>
+        <form id="externalForm">
+          <label for="externalQuery"> Title, author or subject </label>
+          <input
+            id="externalQuery"
+            maxlength="150"
+            placeholder="e.g. ancient Egypt"
+            required=""
+          />
+          <button class="primary">Search online</button>
+        </form>
+        <p id="externalStatus" role="status"></p>
+        <div class="books" id="externalGrid"></div>
+        <button class="secondary" disabled="" id="externalPrev">
+          Previous page
+        </button>
+        <button class="secondary" disabled="" id="externalNext">
+          Next page
+        </button>
+      </section>
+      <!-- SECTION: profile | Assigned responsibility: Fares Mohamed Abdo -->
+      <section class="view" id="profile">
+        <h1>My profile</h1>
+        <p id="profileStatus"></p>
+        <p id="profileCount"></p>
+        <button class="primary" id="profileLogin">Sign in / Sign out</button>
+        <button class="secondary" data-view="favorites">My shelf</button>
+      </section>
+      <!-- SECTION: about | Assigned responsibility: Abdelaziz Mohamed Abdelaziz -->
+      <section class="view" id="about">
+        <h1>About Reading World</h1>
+        <p>Project 10 · Community Library with Mood Shelves</p>
+        <p>
+          Books for Every Mood. A personalized reading experience powered by a
+          rule-based recommendation system.
+        </p>
+        <h2>Project team</h2>
+        <div class="features">
+          <article>
+            <h3>Abdelaziz Mohamed Abdelaziz</h3>
+            <p>Home Page, Navigation and UI</p>
+          </article>
+          <article>
+            <h3>Abdallah Sameh Elkholy</h3>
+            <p>Book Catalog, Mood Shelves and Community</p>
+          </article>
+          <article>
+            <h3>Omar Adham Saber</h3>
+            <p>Questionnaire and Recommendation System</p>
+          </article>
+          <article>
+            <h3>Fares Mohamed Abdo</h3>
+            <p>Animation, Authentication, Database and Administration</p>
+          </article>
+        </div>
+      </section>
+      <section class="view" id="admin">
+        <span class="eyebrow"> LIBRARY MANAGEMENT </span>
+        <h1>Admin dashboard</h1>
+        <p id="adminStatus" role="status">Checking administrator access…</p>
+        <div class="features" id="adminStats"></div>
+        <h2>Moderate community reviews</h2>
+        <div id="adminReviews"></div>
+      </section>
+    </main>
+    <dialog id="details">
+      <button aria-label="Close" class="close">×</button>
+      <div id="detailBody"></div>
+      <form id="reviewForm">
+        <h3>Leave a review</h3>
+        <label>
+          Rating
+          <select id="rating">
+            <option>5</option>
+            <option>4</option>
+            <option>3</option>
+            <option>2</option>
+            <option>1</option>
+          </select>
+        </label>
+        <textarea
+          id="comment"
+          maxlength="500"
+          placeholder="What did you think?"
+          required=""
+        ></textarea>
+        <button class="primary">Post review</button>
+      </form>
+      <div id="bookReviews"></div>
+    </dialog>
+    <dialog id="auth">
+      <button aria-label="Close" class="close">×</button>
+      <h2>Your Reading World account</h2>
+      <form id="authForm">
+        <label>
+          Name (for registration)
+          <input id="name" maxlength="80" />
+        </label>
+        <label>
+          Email
+          <input id="email" required="" type="email" />
+        </label>
+        <label>
+          Password
+          <input id="password" minlength="8" required="" type="password" />
+        </label>
+        <button class="primary" value="login">Sign in</button>
+        <button class="secondary" value="register">Create account</button>
+      </form>
+      <p id="authMessage" role="status"></p>
+    </dialog>
+    <footer>
+      READING WORLD · Books for Every Mood
+      <span id="mode"> </span>
+    </footer>
+    <div id="toast" role="status"></div>
+  </body>
 </html>

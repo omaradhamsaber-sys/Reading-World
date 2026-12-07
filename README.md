@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 <img src="logo.png" width="220">
 
@@ -79,11 +79,10 @@ Run the automated test:
 
 | Member | Assigned Responsibility |
 |---|---|
-| Abdelaziz Mohamed Abdelaziz | Home Page and UI |
-| Abdallah Sameh Elkholy | Book Catalog and Community |
-| Abdallah Sameh Elkholy | Book Catalog and Community |
+| Abdelaziz Mohamed Abdelaziz | Home Page, Navigation and UI |
+| Abdallah Sameh Elkholy | Book Catalog, Mood Shelves and Community |
 | Omar Adham Saber | Questionnaire and Recommendation System |
-| Fares | Animation, Authentication and Database |
+| Fares Mohamed Abdo | Animation, Authentication, Database and Administration |
 
 ## Academic Information
 
@@ -102,4 +101,5 @@ Run the automated test:
 **READING WORLD 2026**
 
 </div>
+
 
