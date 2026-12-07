@@ -81,6 +81,7 @@ Run the automated test:
 |---|---|
 | Abdelaziz Mohamed Abdelaziz | Home Page and UI |
 | Abdallah Sameh Elkholy | Book Catalog and Community |
+| Abdallah Sameh Elkholy | Book Catalog and Community |
 | Omar Adham Saber | Questionnaire and Recommendation System |
 | Fares | Animation, Authentication and Database |
 
@@ -101,3 +102,4 @@ Run the automated test:
 **READING WORLD 2026**
 
 </div>
+
