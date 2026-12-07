@@ -1,0 +1,7 @@
+# Reading World — Project 10
+## Quick start
+Extract the reading-world folder. Open index.html for a local demo (no server). For shared community accounts, place the folder in C:\xampp\htdocs\reading-world, start Apache and MySQL in XAMPP, open http://localhost/phpmyadmin, import schema.sql, then open http://localhost/reading-world/. Default database credentials are for local XAMPP only. Set RW_DB_USER and RW_DB_PASSWORD in the server environment for other installations.
+## Implemented
+CSS 3D opening book with three animated turning pages, skip intro and reduced-motion support; responsive site; four separate questions; 24 manually curated real book titles with illustrative cover placeholders; recommendations using topic 5, mood 4, reading level 3, motivation not scored; search; book detail links to Open Library; favorites, ratings and reviews; copyable reading list; optional PHP/MySQL account and shared review persistence. Local mode uses localStorage, not shared community or authentication.
+## Documentation notes
+HTML layout, CSS visual design, JavaScript recommendation and interaction, PHP PDO prepared statements and password hashing, MySQL users/favorites/reviews. Book metadata currently lives in app.js rather than MySQL. Mood and level tags are editorial judgments. No external book API calls or full book text. No admin dashboard, borrowing, or separate profile page yet. Production hosting would require security hardening, rate limits and testing. The opening is CSS, not video.
