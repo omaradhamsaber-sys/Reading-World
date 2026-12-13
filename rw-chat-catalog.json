@@ -1,0 +1,576 @@
+[
+  {
+    "id": 1,
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "category": "Self Development",
+    "level": "Beginner",
+    "moods": [
+      "Motivated",
+      "Stressed"
+    ],
+    "description": "Small habits and practical systems for change."
+  },
+  {
+    "id": 2,
+    "title": "Make Your Bed",
+    "author": "William H. McRaven",
+    "category": "Self Development",
+    "level": "Beginner",
+    "moods": [
+      "Motivated",
+      "Sad"
+    ],
+    "description": "Short lessons about discipline and resilience."
+  },
+  {
+    "id": 3,
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "category": "Business",
+    "level": "Intermediate",
+    "moods": [
+      "Motivated",
+      "Curious"
+    ],
+    "description": "Strategies for focused work."
+  },
+  {
+    "id": 4,
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "category": "Business",
+    "level": "Beginner",
+    "moods": [
+      "Curious",
+      "Motivated"
+    ],
+    "description": "Stories about behavior and financial decisions."
+  },
+  {
+    "id": 5,
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "category": "Psychology",
+    "level": "Advanced",
+    "moods": [
+      "Curious"
+    ],
+    "description": "An examination of human judgment and decision-making."
+  },
+  {
+    "id": 6,
+    "title": "Man’s Search for Meaning",
+    "author": "Viktor E. Frankl",
+    "category": "Psychology",
+    "level": "Intermediate",
+    "moods": [
+      "Sad",
+      "Stressed",
+      "Motivated"
+    ],
+    "description": "Reflections on meaning and human resilience."
+  },
+  {
+    "id": 7,
+    "title": "The Little Prince",
+    "author": "Antoine de Saint-Exupéry",
+    "category": "Philosophy",
+    "level": "Beginner",
+    "moods": [
+      "Sad",
+      "Relaxed",
+      "Happy"
+    ],
+    "description": "A short fable about friendship and perspective."
+  },
+  {
+    "id": 8,
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "category": "Romance",
+    "level": "Intermediate",
+    "moods": [
+      "Romantic",
+      "Happy"
+    ],
+    "description": "A classic novel of manners and relationships."
+  },
+  {
+    "id": 9,
+    "title": "Persuasion",
+    "author": "Jane Austen",
+    "category": "Romance",
+    "level": "Intermediate",
+    "moods": [
+      "Romantic",
+      "Relaxed"
+    ],
+    "description": "A story of second chances and enduring affection."
+  },
+  {
+    "id": 10,
+    "title": "The Hobbit",
+    "author": "J. R. R. Tolkien",
+    "category": "Adventure",
+    "level": "Intermediate",
+    "moods": [
+      "Excited",
+      "Bored",
+      "Happy"
+    ],
+    "description": "An unexpected journey through a fantastical world."
+  },
+  {
+    "id": 11,
+    "title": "Around the World in Eighty Days",
+    "author": "Jules Verne",
+    "category": "Adventure",
+    "level": "Beginner",
+    "moods": [
+      "Excited",
+      "Bored",
+      "Curious"
+    ],
+    "description": "A race around the world filled with adventure."
+  },
+  {
+    "id": 12,
+    "title": "The Adventures of Sherlock Holmes",
+    "author": "Arthur Conan Doyle",
+    "category": "Mystery",
+    "level": "Beginner",
+    "moods": [
+      "Curious",
+      "Bored",
+      "Excited"
+    ],
+    "description": "A collection of detective stories."
+  },
+  {
+    "id": 13,
+    "title": "The Hound of the Baskervilles",
+    "author": "Arthur Conan Doyle",
+    "category": "Mystery",
+    "level": "Intermediate",
+    "moods": [
+      "Bored",
+      "Curious",
+      "Excited"
+    ],
+    "description": "A mysterious case on the English moor."
+  },
+  {
+    "id": 14,
+    "title": "A Brief History of Time",
+    "author": "Stephen Hawking",
+    "category": "Science",
+    "level": "Advanced",
+    "moods": [
+      "Curious"
+    ],
+    "description": "An introduction to major questions in cosmology."
+  },
+  {
+    "id": 15,
+    "title": "The Body",
+    "author": "Bill Bryson",
+    "category": "Science",
+    "level": "Intermediate",
+    "moods": [
+      "Curious",
+      "Happy"
+    ],
+    "description": "A tour of the human body."
+  },
+  {
+    "id": 16,
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "category": "History",
+    "level": "Intermediate",
+    "moods": [
+      "Curious"
+    ],
+    "description": "A broad account of human history."
+  },
+  {
+    "id": 17,
+    "title": "The Diary of a Young Girl",
+    "author": "Anne Frank",
+    "category": "History",
+    "level": "Intermediate",
+    "moods": [
+      "Curious",
+      "Sad"
+    ],
+    "description": "A historical diary of life in hiding during the Holocaust."
+  },
+  {
+    "id": 18,
+    "title": "Meditations",
+    "author": "Marcus Aurelius",
+    "category": "Philosophy",
+    "level": "Advanced",
+    "moods": [
+      "Relaxed",
+      "Stressed",
+      "Motivated"
+    ],
+    "description": "Personal reflections on Stoic philosophy."
+  },
+  {
+    "id": 19,
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "category": "Adventure",
+    "level": "Beginner",
+    "moods": [
+      "Motivated",
+      "Relaxed"
+    ],
+    "description": "A fable about pursuing a personal dream."
+  },
+  {
+    "id": 20,
+    "title": "The Happiness Project",
+    "author": "Gretchen Rubin",
+    "category": "Self Development",
+    "level": "Beginner",
+    "moods": [
+      "Happy",
+      "Motivated"
+    ],
+    "description": "Experiments in building everyday happiness."
+  },
+  {
+    "id": 21,
+    "title": "The Gifts of Imperfection",
+    "author": "Brené Brown",
+    "category": "Psychology",
+    "level": "Beginner",
+    "moods": [
+      "Stressed",
+      "Sad"
+    ],
+    "description": "Reflections on self-acceptance and connection."
+  },
+  {
+    "id": 22,
+    "title": "The Secret Garden",
+    "author": "Frances Hodgson Burnett",
+    "category": "Adventure",
+    "level": "Beginner",
+    "moods": [
+      "Relaxed",
+      "Happy",
+      "Sad"
+    ],
+    "description": "A story of friendship and renewal."
+  },
+  {
+    "id": 23,
+    "title": "The Art of War",
+    "author": "Sun Tzu",
+    "category": "History",
+    "level": "Intermediate",
+    "moods": [
+      "Motivated",
+      "Curious"
+    ],
+    "description": "Classic reflections on strategy."
+  },
+  {
+    "id": 24,
+    "title": "The Lean Startup",
+    "author": "Eric Ries",
+    "category": "Business",
+    "level": "Advanced",
+    "moods": [
+      "Motivated",
+      "Curious"
+    ],
+    "description": "A framework for testing and developing business ideas."
+  },
+  {
+    "id": 25,
+    "title": "The 7 Habits of Highly Effective People",
+    "author": "Stephen R. Covey",
+    "category": "Self Development",
+    "level": "Intermediate",
+    "moods": [
+      "Motivated"
+    ],
+    "description": "Principles for personal effectiveness."
+  },
+  {
+    "id": 26,
+    "title": "Essentialism",
+    "author": "Greg McKeown",
+    "category": "Self Development",
+    "level": "Beginner",
+    "moods": [
+      "Stressed",
+      "Motivated"
+    ],
+    "description": "Choosing what matters most."
+  },
+  {
+    "id": 27,
+    "title": "The Power of Habit",
+    "author": "Charles Duhigg",
+    "category": "Psychology",
+    "level": "Intermediate",
+    "moods": [
+      "Curious",
+      "Motivated"
+    ],
+    "description": "How habits form and change."
+  },
+  {
+    "id": 28,
+    "title": "Quiet",
+    "author": "Susan Cain",
+    "category": "Psychology",
+    "level": "Intermediate",
+    "moods": [
+      "Relaxed",
+      "Curious"
+    ],
+    "description": "The strengths of introversion."
+  },
+  {
+    "id": 29,
+    "title": "The Richest Man in Babylon",
+    "author": "George S. Clason",
+    "category": "Business",
+    "level": "Beginner",
+    "moods": [
+      "Motivated",
+      "Curious"
+    ],
+    "description": "Financial parables."
+  },
+  {
+    "id": 30,
+    "title": "The Intelligent Investor",
+    "author": "Benjamin Graham",
+    "category": "Business",
+    "level": "Advanced",
+    "moods": [
+      "Curious"
+    ],
+    "description": "Principles of value investing."
+  },
+  {
+    "id": 31,
+    "title": "Emma",
+    "author": "Jane Austen",
+    "category": "Romance",
+    "level": "Intermediate",
+    "moods": [
+      "Happy",
+      "Romantic"
+    ],
+    "description": "A comedy of matchmaking."
+  },
+  {
+    "id": 32,
+    "title": "Jane Eyre",
+    "author": "Charlotte Brontë",
+    "category": "Romance",
+    "level": "Advanced",
+    "moods": [
+      "Romantic",
+      "Curious"
+    ],
+    "description": "Independence and love."
+  },
+  {
+    "id": 33,
+    "title": "Little Women",
+    "author": "Louisa May Alcott",
+    "category": "Romance",
+    "level": "Intermediate",
+    "moods": [
+      "Happy",
+      "Relaxed"
+    ],
+    "description": "Family, growth and affection."
+  },
+  {
+    "id": 34,
+    "title": "Treasure Island",
+    "author": "Robert Louis Stevenson",
+    "category": "Adventure",
+    "level": "Beginner",
+    "moods": [
+      "Excited",
+      "Bored"
+    ],
+    "description": "A classic pirate adventure."
+  },
+  {
+    "id": 35,
+    "title": "The Call of the Wild",
+    "author": "Jack London",
+    "category": "Adventure",
+    "level": "Beginner",
+    "moods": [
+      "Excited",
+      "Bored"
+    ],
+    "description": "Survival in the wilderness."
+  },
+  {
+    "id": 36,
+    "title": "Journey to the Center of the Earth",
+    "author": "Jules Verne",
+    "category": "Adventure",
+    "level": "Intermediate",
+    "moods": [
+      "Excited",
+      "Curious"
+    ],
+    "description": "An underground expedition."
+  },
+  {
+    "id": 37,
+    "title": "The Moonstone",
+    "author": "Wilkie Collins",
+    "category": "Mystery",
+    "level": "Advanced",
+    "moods": [
+      "Curious",
+      "Bored"
+    ],
+    "description": "A missing jewel and a mystery."
+  },
+  {
+    "id": 38,
+    "title": "Murder on the Orient Express",
+    "author": "Agatha Christie",
+    "category": "Mystery",
+    "level": "Intermediate",
+    "moods": [
+      "Excited",
+      "Curious"
+    ],
+    "description": "A detective puzzle on a train."
+  },
+  {
+    "id": 39,
+    "title": "And Then There Were None",
+    "author": "Agatha Christie",
+    "category": "Mystery",
+    "level": "Intermediate",
+    "moods": [
+      "Bored",
+      "Excited"
+    ],
+    "description": "A suspenseful island mystery."
+  },
+  {
+    "id": 40,
+    "title": "Cosmos",
+    "author": "Carl Sagan",
+    "category": "Science",
+    "level": "Intermediate",
+    "moods": [
+      "Curious"
+    ],
+    "description": "A journey through the universe."
+  },
+  {
+    "id": 41,
+    "title": "The Selfish Gene",
+    "author": "Richard Dawkins",
+    "category": "Science",
+    "level": "Advanced",
+    "moods": [
+      "Curious"
+    ],
+    "description": "An account of gene-centered evolution."
+  },
+  {
+    "id": 42,
+    "title": "The Gene",
+    "author": "Siddhartha Mukherjee",
+    "category": "Science",
+    "level": "Advanced",
+    "moods": [
+      "Curious"
+    ],
+    "description": "The history and science of heredity."
+  },
+  {
+    "id": 43,
+    "title": "The Wright Brothers",
+    "author": "David McCullough",
+    "category": "History",
+    "level": "Intermediate",
+    "moods": [
+      "Curious",
+      "Motivated"
+    ],
+    "description": "The story of early aviation."
+  },
+  {
+    "id": 44,
+    "title": "The Guns of August",
+    "author": "Barbara W. Tuchman",
+    "category": "History",
+    "level": "Advanced",
+    "moods": [
+      "Curious"
+    ],
+    "description": "The opening of the First World War."
+  },
+  {
+    "id": 45,
+    "title": "The Histories",
+    "author": "Herodotus",
+    "category": "History",
+    "level": "Advanced",
+    "moods": [
+      "Curious"
+    ],
+    "description": "An ancient account of peoples and wars."
+  },
+  {
+    "id": 46,
+    "title": "Letters from a Stoic",
+    "author": "Seneca",
+    "category": "Philosophy",
+    "level": "Intermediate",
+    "moods": [
+      "Stressed",
+      "Relaxed"
+    ],
+    "description": "Letters on practical philosophy."
+  },
+  {
+    "id": 47,
+    "title": "The Republic",
+    "author": "Plato",
+    "category": "Philosophy",
+    "level": "Advanced",
+    "moods": [
+      "Curious"
+    ],
+    "description": "A dialogue about justice and society."
+  },
+  {
+    "id": 48,
+    "title": "The Prophet",
+    "author": "Kahlil Gibran",
+    "category": "Philosophy",
+    "level": "Beginner",
+    "moods": [
+      "Relaxed",
+      "Sad",
+      "Romantic"
+    ],
+    "description": "Poetic reflections on life."
+  }
+]
